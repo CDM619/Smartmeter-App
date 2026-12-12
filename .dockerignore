@@ -1,0 +1,6 @@
+.env
+.git
+.gitignore
+*.pkl
+__pycache__/
+*.pyc
